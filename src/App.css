@@ -7,7 +7,7 @@
 
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: linear-gradient(135deg, rgba(110, 175, 240, 0.3) 0%, rgba(255, 255, 255, 0.3) 100%), url('./../public/images/sh1.png') no-repeat center center;
+  background: linear-gradient(135deg, rgba(110, 175, 240, 0.3) 0%, rgba(255, 255, 255, 0.3) 100%);
   background-size: cover, cover;
   min-height: 100vh;
   display: flex;
@@ -52,9 +52,9 @@ body::before {
 /* Header */
 .header {
   position: fixed;
-  top: 20px;
+  top: 50%;
   left: 50%;
-  transform: translateX(-50%);
+  transform: translate(-50%, -50%);
   display: flex;
   justify-content: center;
   gap: 20px;
@@ -81,17 +81,7 @@ body::before {
   box-shadow: 0 6px 16px rgba(198, 226, 231, 0.4);
 }
 
-.container {
-  background: rgba(255, 255, 255, 0.1), url('./../public/images/sh1.png') no-repeat center center;
-  background-size: cover;
-  backdrop-filter: blur(3px);
-  border-radius: 20px;
-  padding: 40px;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  max-width: 800px;
-  min-height: 600px;
-}
+
 
 .title {
   text-align: center;
